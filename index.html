@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Bingo CTP Aserrí</title>
+   <link rel="stylesheet" href="styles.css">
+   <!-- Font Awesome para íconos -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   <!-- MARQUESINA PROMOCIONAL -->
+   <div class="marquesina">
+      <marquee behavior="scroll" direction="left" scrollamount="6">
+         🎉 ¡Gran Bingo este sábado 7pm! &nbsp;&nbsp;|&nbsp;&nbsp;
+         🏆 Premio mayor: ₡500,000 en efectivo &nbsp;&nbsp;|&nbsp;&nbsp;
+         🎁 Bingo especial navideño próximamente &nbsp;&nbsp;|&nbsp;&nbsp;
+         📞 Reserva tu cartón: 8800-1234 &nbsp;&nbsp;|&nbsp;&nbsp;
+         🎉 ¡Únete y gana con Bingo CTP Aserrí!
+      </marquee>
+   </div>
+
+   <!-- ENCABEZADO (HEADER) -->
+   <header>
+      <div class="header-logo">
+         <i class="fa-solid fa-star logo-icon"></i>
+         <h1>Bingo CTP Aserrí</h1>
+      </div>
+      <nav>
+         <a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+         <a href="#eventos"><i class="fa-solid fa-calendar"></i> Eventos</a>
+         <a href="#premios"><i class="fa-solid fa-trophy"></i> Premios</a>
+         <a href="#galeria"><i class="fa-solid fa-images"></i> Galería</a>
+         <a href="#ubicacion"><i class="fa-solid fa-map-pin"></i> Ubicación</a>
+         <a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a>
+      </nav>
+      <!-- Botón menú móvil -->
+      <button class="menu-toggle" onclick="toggleMenu()">
+         <i class="fa-solid fa-bars"></i>
+      </button>
+   </header>
+
+   <main>
+
+      <!-- SECCIÓN HERO / BANNER PRINCIPAL -->
+      <section id="inicio" class="hero">
+         <div class="hero-contenido">
+            <h2>¡Vive la emoción de ganar en<br><span>Bingo CTP Aserrí!</span></h2>
+            <p>Participa en nuestros eventos y llévate increíbles premios. ¡Tu próxima gran victoria te espera!</p>
+            <a href="#eventos" class="btn-hero"><i class="fa-solid fa-ticket"></i> Ver próximos eventos</a>
+         </div>
+         <div class="confetti">
+            <span>🎊</span><span>🎉</span><span>⭐</span><span>🎊</span>
+            <span>🎉</span><span>⭐</span><span>🎊</span><span>🎉</span>
+         </div>
+      </section>
+
+      <!-- SECCIÓN EVENTOS -->
+      <section id="eventos">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-calendar-days"></i> Próximos Eventos</h2>
+         <p class="subtitulo">¡No te pierdas ninguna de nuestras actividades!</p>
+         <div class="cards">
+
+            <div class="card">
+               <div class="card-icono"><i class="fa-solid fa-moon"></i></div>
+               <h3>Bingo Nocturno</h3>
+               <p><i class="fa-solid fa-calendar"></i> Viernes 6 de junio</p>
+               <p><i class="fa-solid fa-clock"></i> 7:00 pm</p>
+               <p>Tipo: Semanal</p>
+               <p class="card-desc">¡La noche perfecta para ganar grandes premios con amigos y familia!</p>
+               <span class="etiqueta regular">Regular</span>
+            </div>
+
+            <div class="card destacada">
+               <div class="card-icono"><i class="fa-solid fa-star"></i></div>
+               <h3>Bingo Especial</h3>
+               <p><i class="fa-solid fa-calendar"></i> Domingo 8 de junio</p>
+               <p><i class="fa-solid fa-clock"></i> 5:00 pm</p>
+               <p>Tipo: Especial</p>
+               <p class="card-desc">¡Premios dobles y sorpresas para todos los participantes!</p>
+               <span class="etiqueta especial">⭐ Especial</span>
+            </div>
+
+            <div class="card">
+               <div class="card-icono"><i class="fa-solid fa-crown"></i></div>
+               <h3>Gran Bingo Mensual</h3>
+               <p><i class="fa-solid fa-calendar"></i> Sábado 28 de junio</p>
+               <p><i class="fa-solid fa-clock"></i> 6:00 pm</p>
+               <p>Tipo: Mensual</p>
+               <p class="card-desc">El evento más esperado del mes. ¡Premio mayor garantizado!</p>
+               <span class="etiqueta especial">👑 Gran Premio</span>
+            </div>
+
+         </div>
+      </section>
+
+      <!-- SECCIÓN PREMIOS -->
+      <section id="premios" class="seccion-oscura">
+         <h2 class="titulo-seccion claro"><i class="fa-solid fa-trophy"></i> Premios</h2>
+         <p class="subtitulo claro">¡Podrías ser el próximo ganador! 🏆</p>
+
+         <div class="premios-grid">
+            <div class="premio-card">
+               <i class="fa-solid fa-money-bill-wave premio-icono"></i>
+               <h3>Premio Mayor</h3>
+               <p class="monto">₡500,000</p>
+               <p>En efectivo para el ganador del cartón lleno</p>
+            </div>
+            <div class="premio-card">
+               <i class="fa-solid fa-gift premio-icono"></i>
+               <h3>Premio Especial</h3>
+               <p class="monto">Electrodomésticos</p>
+               <p>Refrigeradoras, televisores y más sorpresas</p>
+            </div>
+            <div class="premio-card">
+               <i class="fa-solid fa-basket-shopping premio-icono"></i>
+               <h3>Canastas</h3>
+               <p class="monto">¡Todos los cartones!</p>
+               <p>Víveres, regalos y premios en cada ronda</p>
+            </div>
+         </div>
+
+         <p class="motivador">✨ ¡No pierdas la oportunidad, cada cartón es una nueva posibilidad de ganar! ✨</p>
+      </section>
+
+      <!-- SECCIÓN CÓMO JUGAR -->
+      <section id="jugar">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-circle-question"></i> ¿Cómo Jugar?</h2>
+         <p class="subtitulo">¡Es muy sencillo! Sigue estos pasos:</p>
+         <div class="pasos">
+            <div class="paso">
+               <div class="paso-numero">1</div>
+               <i class="fa-solid fa-ticket paso-icono"></i>
+               <h3>Compra tu cartón</h3>
+               <p>Adquiere tu cartón de bingo en la entrada del evento o de forma anticipada.</p>
+            </div>
+            <div class="paso">
+               <div class="paso-numero">2</div>
+               <i class="fa-solid fa-ear-listen paso-icono"></i>
+               <h3>Escucha los números</h3>
+               <p>Presta atención a los números que va anunciando el presentador del bingo.</p>
+            </div>
+            <div class="paso">
+               <div class="paso-numero">3</div>
+               <i class="fa-solid fa-check-to-slot paso-icono"></i>
+               <h3>Marca tu cartón</h3>
+               <p>Marca cada número que salga en tu cartón. ¡Concéntrate y no pierdas ninguno!</p>
+            </div>
+            <div class="paso">
+               <div class="paso-numero">4</div>
+               <i class="fa-solid fa-bullhorn paso-icono"></i>
+               <h3>¡Canta Bingo!</h3>
+               <p>Cuando completes tu cartón, ¡levanta la mano y grita BINGO para ganar!</p>
+            </div>
+         </div>
+      </section>
+
+      <!-- SECCIÓN GALERÍA -->
+      <section id="galeria" class="seccion-gris">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-images"></i> Galería</h2>
+         <p class="subtitulo">Momentos especiales de nuestros eventos</p>
+
+         <!-- CARRUSEL -->
+         <div class="carrusel-contenedor">
+            <div class="carrusel-item">
+               <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=800&auto=format&fit=crop" alt="Evento de bingo">
+               <div class="carrusel-texto">Bingo Nocturno - Mayo 2026</div>
+            </div>
+            <div class="carrusel-item">
+               <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800&auto=format&fit=crop" alt="Ganadores del bingo">
+               <div class="carrusel-texto">¡Nuestros Ganadores!</div>
+            </div>
+            <div class="carrusel-item">
+               <img src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?w=800&auto=format&fit=crop" alt="Ambiente del bingo">
+               <div class="carrusel-texto">Gran Bingo Mensual</div>
+            </div>
+         </div>
+
+         <!-- GRID DE FOTOS -->
+         <div class="grid">
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&auto=format&fit=crop" alt="Evento bingo 1">
+            </div>
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&auto=format&fit=crop" alt="Evento bingo 2">
+            </div>
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400&auto=format&fit=crop" alt="Evento bingo 3">
+            </div>
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&auto=format&fit=crop" alt="Premios bingo">
+            </div>
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&auto=format&fit=crop" alt="Ambiente festivo">
+            </div>
+            <div class="img">
+               <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=400&auto=format&fit=crop" alt="Celebración">
+            </div>
+         </div>
+      </section>
+
+      <!-- SECCIÓN MULTIMEDIA -->
+      <section id="multimedia">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-film"></i> Multimedia</h2>
+         <p class="subtitulo">¡Mira y escucha el ambiente de nuestros eventos!</p>
+
+         <div class="multimedia-grid">
+            <div class="media-box">
+               <h3><i class="fa-solid fa-video"></i> Video Promocional</h3>
+               <!-- Video de muestra de YouTube embed -->
+               <iframe
+                  width="100%"
+                  height="280"
+                  src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                  title="Video Bingo CTP Aserrí"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+               </iframe>
+               <p class="media-nota">Reemplaza este video con tu propio archivo de video</p>
+            </div>
+            <div class="media-box">
+               <h3><i class="fa-solid fa-music"></i> Música del Evento</h3>
+               <div class="audio-player">
+                  <i class="fa-solid fa-music audio-icono"></i>
+                  <p>Ambiente Musical</p>
+                  <!-- Audio: coloca aquí tu archivo de audio -->
+                  <audio controls style="width:100%; margin-top:15px;">
+                     <source src="audio.mp3" type="audio/mpeg">
+                     Tu navegador no soporta audio HTML5.
+                  </audio>
+                  <p class="media-nota">Reemplaza con tu archivo de audio (.mp3)</p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- SECCIÓN UBICACIÓN -->
+      <section id="ubicacion" class="seccion-gris">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-map-pin"></i> Ubicación</h2>
+         <p class="subtitulo">¡Ven a visitarnos, te esperamos!</p>
+
+         <div class="ubicacion-contenido">
+            <div class="ubicacion-info">
+               <div class="info-item">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <div>
+                     <h3>Dirección</h3>
+                     <p>CTP Aserrí, Aserrí, San José, Costa Rica</p>
+                  </div>
+               </div>
+               <div class="info-item">
+                  <i class="fa-solid fa-compass"></i>
+                  <div>
+                     <h3>Referencias</h3>
+                     <p>Del parque central de Aserrí, 200 metros al norte.</p>
+                  </div>
+               </div>
+               <div class="info-item">
+                  <i class="fa-solid fa-clock"></i>
+                  <div>
+                     <h3>Horarios de Eventos</h3>
+                     <p>Viernes: 7:00 pm</p>
+                     <p>Sábados y Domingos: 5:00 pm</p>
+                  </div>
+               </div>
+            </div>
+            <div class="mapa">
+               <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d982.7126404531645!2d-84.09303051023882!3d9.862902170658433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0fd568409dbc9%3A0x274a381c4aa61b9b!2zQXNlcnLDrSwgU2FuIEpvc8OpLCBBc2VycsOt!5e0!3m2!1ses-419!2scr!4v1777245630302!5m2!1ses-419!2scr"
+                  width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+               </iframe>
+            </div>
+         </div>
+      </section>
+
+      <!-- SECCIÓN CONTACTO -->
+      <section id="contacto">
+         <h2 class="titulo-seccion"><i class="fa-solid fa-envelope"></i> Contacto</h2>
+         <p class="subtitulo">¿Tienes preguntas? ¡Escríbenos, con gusto te atendemos!</p>
+
+         <div class="contacto-contenedor">
+            <div class="contacto-info">
+               <h3>Atención al Cliente</h3>
+               <p><i class="fa-solid fa-phone"></i> 8800-1234</p>
+               <p><i class="fa-solid fa-envelope"></i> bingo.ctpasserri@gmail.com</p>
+               <p><i class="fa-brands fa-instagram"></i> @bingoctpasserri</p>
+               <p><i class="fa-brands fa-facebook"></i> Bingo CTP Aserrí</p>
+               <p class="horario-atencion">
+                  <i class="fa-solid fa-clock"></i>
+                  Atención: Lunes a Viernes de 8am a 6pm
+               </p>
+            </div>
+
+            <form class="formulario">
+               <label for="nombre">Nombre completo:</label>
+               <input type="text" id="nombre" name="nombre" placeholder="Ej: María González" required>
+
+               <label for="correo">Correo electrónico:</label>
+               <input type="email" id="correo" name="correo" placeholder="Ej: maria@correo.com" required>
+
+               <label for="telefono">Teléfono (opcional):</label>
+               <input type="tel" id="telefono" name="telefono" placeholder="Ej: 8888-8888">
+
+               <label for="evento">Evento de interés:</label>
+               <select id="evento" name="evento">
+                  <option value="">-- Selecciona un evento --</option>
+                  <option value="nocturno">Bingo Nocturno (Viernes)</option>
+                  <option value="especial">Bingo Especial (Domingo)</option>
+                  <option value="mensual">Gran Bingo Mensual</option>
+               </select>
+
+               <label for="mensaje">Mensaje:</label>
+               <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..."></textarea>
+
+               <button type="button" onclick="enviarFormulario()">
+                  <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+               </button>
+            </form>
+         </div>
+      </section>
+
+   </main>
+
+   <!-- PIE DE PÁGINA (FOOTER) -->
+   <footer>
+      <div class="footer-grid">
+
+         <div class="footer-col">
+            <h3><i class="fa-solid fa-star"></i> Bingo CTP Aserrí</h3>
+            <p>Diversión, emoción y grandes premios para toda la familia en Aserrí, San José.</p>
+         </div>
+
+         <div class="footer-col">
+            <h3><i class="fa-solid fa-clock"></i> Horarios de Atención</h3>
+            <p>Lunes a Viernes: 8am – 6pm</p>
+            <p>Sábado: 10am – 8pm</p>
+            <p>Domingo: 12pm – 8pm</p>
+         </div>
+
+         <div class="footer-col">
+            <h3><i class="fa-solid fa-share-nodes"></i> Redes Sociales</h3>
+            <div class="redes">
+               <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+               <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+               <a href="#"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            </div>
+         </div>
+
+         <div class="footer-col">
+            <h3><i class="fa-solid fa-phone"></i> Contacto</h3>
+            <p>📞 8800-1234</p>
+            <p>✉ bingo.ctpasserri@gmail.com</p>
+            <p>📍 Aserrí, San José</p>
+         </div>
+
+      </div>
+
+      <div class="footer-bottom">
+         <p>© 2026 Bingo CTP Aserrí · Todos los derechos reservados · Aserrí, San José, Costa Rica</p>
+      </div>
+   </footer>
+
+   <script>
+      // Menú responsive
+      function toggleMenu() {
+         const nav = document.querySelector('nav');
+         nav.classList.toggle('abierto');
+      }
+
+      // Mensaje al enviar formulario
+      function enviarFormulario() {
+         const nombre = document.getElementById('nombre').value;
+         if (nombre.trim() === '') {
+            alert('Por favor ingresa tu nombre.');
+            return;
+         }
+         alert('¡Gracias ' + nombre + '! Tu mensaje fue enviado. Te contactaremos pronto. 🎉');
+      }
+
+      // Scroll suave para navegación
+      document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+         enlace.addEventListener('click', function (e) {
+            e.preventDefault();
+            const destino = document.querySelector(this.getAttribute('href'));
+            if (destino) {
+               destino.scrollIntoView({ behavior: 'smooth' });
+               // Cerrar menú móvil si está abierto
+               document.querySelector('nav').classList.remove('abierto');
+            }
+         });
+      });
+   </script>
+
+</body>
+
+</html>
